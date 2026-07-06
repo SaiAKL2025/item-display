@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Item Display</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>Item Display</h1>
+
+    <select id="itemSelect">
+      <option value="">-- Select an item --</option>
+    </select>
+
+    <hr />
+
+    <div class="detail">
+      <div class="row"><span class="label">ID</span><span class="value" id="itemId"></span></div>
+      <div class="row"><span class="label">Name</span><span class="value" id="itemName"></span></div>
+      <div class="row"><span class="label">Category</span><span class="value" id="itemCategory"></span></div>
+      <div class="row"><span class="label">Inventory Amt.</span><span class="value" id="itemInventory"></span></div>
+      <div class="row"><span class="label">List price</span><span class="value" id="itemPrice"></span></div>
+    </div>
+  </div>
+
+  <!-- item-list.js MUST load before script.js -->
+  <script src="item-list.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
